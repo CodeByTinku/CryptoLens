@@ -1,0 +1,275 @@
+.coin-table-wrapper {
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  animation: fadeInUp 500ms ease-out both;
+  animation-delay: 300ms;
+}
+
+.coin-table-header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border-glass);
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.section-icon {
+  color: var(--accent-primary);
+}
+
+.coin-count {
+  font-size: 0.8rem;
+  color: var(--text-tertiary);
+  background: var(--bg-tertiary);
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-mono);
+}
+
+/* Table */
+.coin-table-container {
+  overflow-x: auto;
+}
+
+.coin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.coin-table thead th {
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-tertiary);
+  border-bottom: 1px solid var(--border-glass);
+  white-space: nowrap;
+  position: sticky;
+  top: 0;
+  background: var(--bg-secondary);
+  z-index: 2;
+  user-select: none;
+}
+
+.coin-table thead th.sortable {
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.coin-table thead th.sortable:hover {
+  color: var(--accent-primary);
+}
+
+.sort-icon {
+  font-size: 12px;
+  vertical-align: middle;
+  margin-left: 2px;
+}
+
+/* Rows */
+.coin-row {
+  cursor: pointer;
+  transition: var(--transition-fast);
+  animation: fadeIn 300ms ease-out both;
+}
+
+.coin-row:hover {
+  background: var(--bg-card-hover);
+}
+
+.coin-row td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border-glass);
+  white-space: nowrap;
+}
+
+/* Favorite */
+.td-fav {
+  width: 40px;
+}
+
+.fav-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 4px;
+  font-size: 14px;
+  display: flex;
+  transition: var(--transition-fast);
+}
+
+.fav-btn:hover {
+  color: var(--yellow);
+  transform: scale(1.2);
+}
+
+.fav-btn.active {
+  color: var(--yellow);
+}
+
+.fav-btn.active svg {
+  fill: var(--yellow);
+}
+
+/* Rank */
+.td-rank {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-tertiary);
+  width: 50px;
+}
+
+/* Coin identity */
+.coin-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.coin-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--bg-tertiary);
+}
+
+.coin-name-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.coin-name {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 0.9rem;
+}
+
+.coin-symbol {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-tertiary);
+}
+
+/* Price */
+.price-value {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* Change cells */
+.change-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 0.8rem;
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.td-change.positive .change-badge {
+  color: var(--green);
+  background: var(--green-soft);
+}
+
+.td-change.negative .change-badge {
+  color: var(--red);
+  background: var(--red-soft);
+}
+
+.td-change.neutral .change-badge {
+  color: var(--text-tertiary);
+}
+
+/* Market cap & volume */
+.td-mcap, .td-volume {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+/* Sparkline */
+.sparkline-svg {
+  display: block;
+}
+
+/* Load more */
+.load-more-btn {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  background: none;
+  border: none;
+  border-top: 1px solid var(--border-glass);
+  color: var(--accent-primary);
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: var(--transition-base);
+}
+
+.load-more-btn:hover {
+  background: var(--bg-tertiary);
+  color: var(--accent-cyan);
+}
+
+/* Loading skeleton */
+.table-loading {
+  padding: 8px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.table-skeleton-row {
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .hide-tablet {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .hide-mobile {
+    display: none;
+  }
+  
+  .coin-table thead th,
+  .coin-row td {
+    padding: 10px 12px;
+  }
+  
+  .coin-icon {
+    width: 28px;
+    height: 28px;
+  }
+  
+  .coin-name {
+    font-size: 0.8rem;
+  }
+}

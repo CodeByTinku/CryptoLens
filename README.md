@@ -8,6 +8,14 @@ A modern, real-time cryptocurrency analytics and market tracking dashboard built
 
 ---
 
+## 📸 Screenshots
+
+![CryptoLens Dashboard Overview](./screenshot-1.png)
+
+![CryptoLens Market Table & Coin Details](./screenshot-2.png)
+
+---
+
 ## ✨ Features
 
 - **📈 Interactive TradingView Charts** — Switch seamlessly between **Area/Line** and **Candlestick (OHLC)** views across `24h`, `7d`, `30d`, `90d`, and `1y` timeframes.

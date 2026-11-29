@@ -10,9 +10,9 @@ A modern, real-time cryptocurrency analytics and market tracking dashboard built
 
 ## 📸 Screenshots
 
-![CryptoLens Dashboard Overview](./screenshot-1.png)
+![CryptoLens Dashboard Overview](./public/sc-1.png)
 
-![CryptoLens Market Table & Coin Details](./screenshot-2.png)
+![CryptoLens Market Table & Coin Details](./public/sc-2.png)
 
 ---
 

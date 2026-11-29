@@ -92,7 +92,7 @@ function App() {
         {/* Footer */}
         <footer className="app-footer">
           <div className="footer-content">
-            <span className="footer-brand">CryptoVault</span>
+            <span className="footer-brand">CryptoLens</span>
             <span className="footer-info">
               Powered by CoinGecko API • Data updates every 2 minutes
             </span>

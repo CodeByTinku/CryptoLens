@@ -12,7 +12,7 @@ export default function Header({ lastUpdated, onRefresh, onSelectCoin, loading }
             <SiBitcoin className="brand-icon" />
           </div>
           <div className="brand-text">
-            <h1 className="brand-name">CryptoVault</h1>
+            <h1 className="brand-name">CryptoLens</h1>
             <span className="brand-tagline">Real-Time Market Intelligence</span>
           </div>
         </div>
